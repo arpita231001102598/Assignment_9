@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "The Art of Slow Living",
+      "author": "Arpita Roy",
+      "category": "Lifestyle",
+      "content": "In a world that constantly asks us to move faster, slow living reminds us that life is not a race. It is about finding happiness in ordinary moments, enjoying a quiet morning, reading a good book, and spending time with people who matter. We often become so focused on what comes next that we forget to appreciate what is happening right now. Slow living encourages us to be more intentional with our time and choices. It does not mean doing everything slowly. It means giving attention to the things that truly deserve it.",
+      "images": [
+        "https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000"
+      ],
+      "videos": [],
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Finding Inspiration in Everyday Moments",
+      "author": "Priya Sen",
+      "category": "Inspiration",
+      "content": "Inspiration does not always arrive through extraordinary experiences. Sometimes it appears in a conversation, a beautiful sunset, a favourite song, or a new idea written in a notebook. Paying attention to the little things can help us discover creativity in unexpected places. The world around us is full of stories waiting to be noticed. Keep exploring, keep learning, and never underestimate the power of a small beginning.",
+      "images": [
+        "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1000"
+      ],
+      "videos": [],
+      "createdAt": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "A Little Guide to Creative Thinking",
+      "author": "Rahul Das",
+      "category": "Creativity",
+      "content": "Creative thinking begins when we allow ourselves to look at familiar things from a different perspective. It is not limited to artists or designers. Everyone can develop creativity by asking questions, experimenting with ideas, and learning from mistakes. Try writing down your thoughts, exploring different interests, and giving yourself time to think. A creative idea does not need to be perfect from the beginning. It only needs a chance to grow.",
+      "images": [
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1000"
+      ],
+      "videos": [],
+      "createdAt": "2026-12-05T12:00:00.000Z"
+    }
+  ]
+}
