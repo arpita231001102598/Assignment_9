@@ -1,3 +1,4 @@
+
 {
   "name": "assignment9",
   "private": true,
@@ -6,17 +7,18 @@
   "scripts": {
     "dev": "vite",
     "server": "json-server --watch db.json --port 5000",
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "axios": "^1.7.9",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "json-server": "0.17.4"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^6.0.5",
-    "json-server": "0.17.4"
+    "vite": "^6.0.5"
   }
 }
