@@ -1,8 +1,13 @@
+
 import { useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/blogs";
+// Local backend is used during development.
+// Render backend is used after deployment.
+const API_URL = import.meta.env.VITE_API_URL
+  ? `${import.meta.env.VITE_API_URL}/blogs`
+  : "http://localhost:5000/blogs";
 
 const emptyForm = {
   title: "",
@@ -79,7 +84,7 @@ function App() {
       setBlogs(response.data);
     } catch (err) {
       setError(
-        "Unable to load blogs. Please make sure JSON Server is running."
+        "Unable to load blogs. Please check your internet connection or backend server."
       );
     } finally {
       setLoading(false);
